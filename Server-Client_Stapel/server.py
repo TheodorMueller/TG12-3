@@ -15,25 +15,12 @@ def Anzeige():
 # Route für die Hauptseite
 @app.route('/')
 def home():
-    return render_template('index.html')
-
-@app.route('/Stack')
-def stack():
-    return render_template('Stack.html')
-
-@app.route('/Warteschlange')
-def warteschlange():
-    return render_template('Warteschlange.html')
+    return render_template('WbClient.html')
 
 # Impressum-Seite
 @app.route('/profil')
 def impressum():
     return "<html><body><h1>Impressum</h1><p>Ich bin Theodor</p></body></html>"
-
-# HTML Seite
-@app.route('/steckbrief')
-def steckbrief():
-    return render_template('index.html')
 
 
 

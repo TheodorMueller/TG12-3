@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="de" data-bs-theme="dark">
+    <head>
+        <link rel="stylesheet" href="static/style.css">
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Stacks und Warteschlange</title>
+
+        <!--...-->
+    </head>
+    <header>
+        <h1>Warteschlange</h1>
+        <div class="ubers">
+            <hr>
+            <hr>
+        </div>
+    </header>
+    <body>
+        <br>
+        <!-- Formular -->
+        <form id="Warteschlange-Daten">
+            <h3>Warteschlange</h3>
+            <div>
+                <label>Anfügen: <br></label>
+                <input type="string" name="anf" id="anf" min="1">
+            </div>
+            <div>
+                <label>Wegnehmen: <br></label>
+                <input type="string" name="weg" id="weg" min="1">
+            </div>
+            <br>
+            <div>
+                <button id="submit-Warteschlange">Abschicken</button>
+            </div>
+            <hr>
+        </form>
+        <div>
+            <label>Antwort: </label><br>
+            <pre id="serverAntwort-Warteschlange"></pre>
+            <hr>
+        </div>
+
+        <form id="Stack-Daten">
+            <h3>Stack</h3>
+            <div>
+                <label>Push: <br></label>
+                <input type="string" name="push" id="push" min="1">
+            </div>
+            <div>
+                <label>Pop: <br></label>
+                <input type="string" name="pop" id="pop" min="1">
+            </div>
+            <br>
+            <div>
+                <button id="submit-Stack">Abschicken</button>
+            </div>
+            <hr>
+        </form>
+        <div>
+            <label>Antwort: </label><br>
+            <pre id="serverAntwort-Stack"></pre>
+            <hr>
+        </div>
+
+
+
+        <!-- JavaScript einbindung-->
+         <script src="JSclient.js"></script>
+    </body>
+</html>
