@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stapel und Warteschlange</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <h1>Stapel und Warteschlange</h1>
+
+  <!-- data-name sagt dem JavaScript, welche Struktur gemeint ist -->
+  <section data-name="stapel">
+    <h2>Stapel (Stack)</h2>
+    <form> <!-- Enter oder Knopf löst push aus -->
+      <label>Neuer String <input type="text" maxlength="100"></label>
+      <button data-op="push">push</button>
+    </form>
+    <button data-op="pop">pop</button>
+    <button data-op="top">top</button>
+    <button data-op="ist_leer">ist_leer</button>
+    <button data-op="anzahl_elemente">anzahl_elemente</button>
+    <button data-op="neu">Neuer Stapel</button>
+    <p class="meldung" aria-live="polite"></p>
+    <p>Oben (zuletzt eingefügt)</p>
+    <ol class="inhalt"></ol>
+    <p>Unten</p>
+  </section>
+
+  <section data-name="warteschlange">
+    <h2>Warteschlange (Queue)</h2>
+    <form>
+      <label>Neuer String <input type="text" maxlength="100"></label>
+      <button data-op="enqueue">enqueue</button>
+    </form>
+    <button data-op="dequeue">dequeue</button>
+    <button data-op="ist_leer">ist_leer</button>
+    <button data-op="anzahl_elemente">anzahl_elemente</button>
+    <button data-op="neu">Neue Warteschlange</button>
+    <p class="meldung" aria-live="polite"></p>
+    <p>Links ist vorne (wird als Nächstes entfernt), rechts ist hinten.</p>
+    <ol class="inhalt"></ol>
+  </section>
+
+  <script src="/static/JSclient.js"></script>
+</body>
+</html>

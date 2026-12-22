@@ -1,0 +1,8 @@
+body { font-family: system-ui, sans-serif; max-width: 46rem; margin: auto; padding: 1rem; background: #101820; color: #eef2f5; }
+section { border-top: 2px solid #4a6074; margin-top: 2rem; }
+input, button { font: inherit; padding: .4rem .7rem; margin: .2rem 0; }
+.meldung { min-height: 1.5em; color: #8fe3b0; }
+.meldung.fehler { color: #ff9d8f; }
+.inhalt { list-style: none; padding: 0; display: flex; gap: .4rem; overflow-x: auto; }
+.inhalt li { border: 2px solid #7db8e8; padding: .5rem 1rem; white-space: pre; }
+[data-name="stapel"] .inhalt { flex-direction: column; width: fit-content; min-width: 12rem; }
